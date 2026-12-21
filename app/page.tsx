@@ -402,20 +402,12 @@ export default function Home() {
 
               <div className="flex flex-wrap items-center gap-5 pt-2">
                 <a
-                  href="https://food-rush-web.vercel.app"
+                  href="https://foodrushbr.com.br"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-sm text-(--accent) hover:underline font-semibold"
                 >
-                  Live Demo <FaExternalLinkAlt className="text-xs" />
-                </a>
-                <a
-                  href="https://github.com/theusinhoiost/FoodRush-Backend"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm text-(--accent) hover:underline font-semibold"
-                >
-                  <FaGithub className="text-base" /> Backend (Java / Spring)
+                  foodrushbr.com.br <FaExternalLinkAlt className="text-xs" />
                 </a>
                 <a
                   href="https://github.com/theusinhoiost/FoodRush-Web"
@@ -425,6 +417,9 @@ export default function Home() {
                 >
                   <FaGithub className="text-base" /> Frontend (Angular 22)
                 </a>
+                <span className="inline-flex items-center gap-1.5 text-xs font-mono text-(--text-muted) bg-(--bg-main) border border-(--border-color) px-2.5 py-1 rounded">
+                  Backend Privado (Produto Comercial)
+                </span>
               </div>
             </motion.div>
 
@@ -499,89 +494,6 @@ export default function Home() {
                   className="inline-flex items-center gap-1.5 text-sm text-(--accent) hover:underline font-semibold"
                 >
                   <FaGithub className="text-base" /> Repository
-                </a>
-              </div>
-            </motion.div>
-
-            {/* PetTracker */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="p-6 rounded-xl border border-(--border-color) bg-(--bg-secondary)/20 hover:border-orange-500/50 transition-all flex flex-col justify-between group"
-            >
-              <div>
-                <div className="flex justify-between items-start mb-3">
-                  <div>
-                    <h3 className="text-xl font-bold group-hover:text-orange-400 transition-colors">
-                      PetTracker SaaS
-                    </h3>
-                    <span className="text-xs text-(--text-muted)">
-                      Pet Healthcare, Proactive Cron Engine & Cloud Telemetry
-                    </span>
-                  </div>
-
-                  <span className="text-[11px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded shrink-0">
-                    In Production
-                  </span>
-                </div>
-
-                <p className="text-sm text-(--text-muted) mb-6 leading-relaxed">
-                  Full-stack pet health management platform built with <strong>NestJS 11</strong>, <strong>Next.js 16</strong>,{" "}
-                  <strong>React 19</strong>, and <strong>PostgreSQL</strong>. Features <strong>Google OAuth 2.0</strong> (single-use hashed code exchange),
-                  rotating <strong>JWT Refresh Tokens</strong>, <strong>RBAC</strong>, <strong>AES-256-CTR</strong> encryption, and{" "}
-                  <strong>AWS S3</strong> private storage with pre-signed URLs. Includes a daily{" "}
-                  <strong>Cron Job</strong> for automated vaccine reminders, <strong>Prometheus & Grafana Cloud (Alloy)</strong> telemetry,{" "}
-                  <strong>GitHub Actions CI/CD</strong>, interactive <strong>Recharts</strong> analytics, and <strong>next-intl</strong> (EN/PT) localization.
-                </p>
-
-                <div className="flex flex-wrap gap-1.5 mb-6">
-                  {[
-                    "NestJS 11",
-                    "Next.js 16",
-                    "React 19",
-                    "PostgreSQL",
-                    "TypeORM",
-                    "Google OAuth 2.0 & JWT",
-                    "AWS S3",
-                    "Prometheus & Grafana Cloud",
-                    "GitHub Actions CI/CD",
-                    "next-intl (i18n)",
-                  ].map((tag) => (
-                    <span
-                      key={tag}
-                      className="text-[11px] font-mono bg-(--bg-main) text-orange-400 px-2.5 py-0.5 rounded border border-(--border-color)"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div className="flex flex-wrap items-center gap-4 pt-2">
-                <a
-                  href="https://pet-tracker-web.vercel.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm text-(--accent) hover:underline font-semibold"
-                >
-                  Live Demo <FaExternalLinkAlt className="text-xs" />
-                </a>
-                <a
-                  href="https://github.com/theusinhoiost/Pet-Tracker-Backend"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm text-(--accent) hover:underline font-semibold"
-                >
-                  <FaGithub className="text-base" /> Backend (NestJS)
-                </a>
-                <a
-                  href="https://github.com/theusinhoiost/Pet-Tracker-Web"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm text-(--accent) hover:underline font-semibold"
-                >
-                  <FaGithub className="text-base" /> Frontend (Next.js)
                 </a>
               </div>
             </motion.div>
