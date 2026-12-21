@@ -480,7 +480,7 @@ export default function Home() {
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <a
-                  href="https://likedeliveryapp.vercel.app/"
+                  href="https://bearadelivery.com.br"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-sm text-(--accent) hover:underline font-semibold"
@@ -488,7 +488,7 @@ export default function Home() {
                   Live Demo <FaExternalLinkAlt className="text-xs" />
                 </a>
                 <a
-                  href="https://github.com/Bear-System-Brasil/Bear-delivery-app-web"
+                  href="https://github.com/Beara-Brasil/Beara-delivery-app-web"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-sm text-(--accent) hover:underline font-semibold"
@@ -506,7 +506,10 @@ export default function Home() {
         id="contact"
         className="bg-(--bg-secondary)/30 py-12 border-t border-(--border-color)/50 text-center"
       >
-        <div className="flex justify-center gap-6 mb-6 text-xl">
+        <p className="mb-4 text-sm text-(--text-muted)">
+            <a href="mailto:matheus.iostrc@gmail.com">matheus.iostrc@gmail.com</a>
+          </p>
+          <div className="flex justify-center gap-6 mb-6 text-xl">
           <a
             href="https://github.com/theusinhoiost"
             target="_blank"
