@@ -501,6 +501,67 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Experience & Education */}
+      <section id="experience" className="py-20 px-6 border-t border-(--border-color)/40">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-2xl font-bold text-center mb-12">
+            Experience &amp; Education
+          </h2>
+
+          <div className="space-y-6">
+            <div className="p-6 rounded-xl border border-(--border-color) bg-(--bg-secondary)/20">
+              <div className="flex flex-wrap justify-between items-start gap-2 mb-2">
+                <h3 className="text-lg font-bold">
+                  Full Stack Developer — Bear System Brasil (BearaDelivery SaaS)
+                </h3>
+                <span className="text-xs font-mono text-(--text-muted)">
+                  Remote · Mar 2026 – Present
+                </span>
+              </div>
+              <p className="text-sm text-(--text-muted) leading-relaxed">
+                Production delivery SaaS for consumers, restaurants and couriers. Frontend architecture with React/Next.js, REST APIs with Node.js/NestJS, real-time order tracking via WebSocket/polling, production debugging and code reviews. Stack: TypeScript, PostgreSQL, TypeORM, Redis, JWT/RBAC, AWS S3.
+              </p>
+            </div>
+
+            <div className="p-6 rounded-xl border border-(--border-color) bg-(--bg-secondary)/20">
+              <div className="flex flex-wrap justify-between items-start gap-2">
+                <h3 className="text-lg font-bold">
+                  Software Developer Intern — Yeb Inteligência de Mercado
+                </h3>
+                <span className="text-xs font-mono text-(--text-muted)">
+                  On-site · Apr – Aug 2025
+                </span>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-xl border border-(--border-color) bg-(--bg-secondary)/20">
+              <div className="flex flex-wrap justify-between items-start gap-2 mb-2">
+                <h3 className="text-lg font-bold">
+                  Systems &amp; Infrastructure Analyst — Independent IT Consulting
+                </h3>
+                <span className="text-xs font-mono text-(--text-muted)">
+                  Rio Claro, SP · Jul 2022 – Mar 2025
+                </span>
+              </div>
+              <p className="text-sm text-(--text-muted) leading-relaxed">
+                Hardware/software diagnostics, system configuration, network maintenance and peripheral troubleshooting for local clients.
+              </p>
+            </div>
+
+            <div className="p-6 rounded-xl border border-(--border-color) bg-(--bg-secondary)/20">
+              <div className="flex flex-wrap justify-between items-start gap-2">
+                <h3 className="text-lg font-bold">
+                  B.Sc. Computer Science — Universidade Paulista (UNIP), Campus Limeira
+                </h3>
+                <span className="text-xs font-mono text-(--text-muted)">
+                  2022 – 2026
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
       <footer
         id="contact"
