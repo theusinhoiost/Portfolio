@@ -423,7 +423,7 @@ export default function Home() {
               </div>
             </motion.div>
 
-            {/* BearDelivery */}
+            {/* BearaDelivery */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -434,7 +434,7 @@ export default function Home() {
                 <div className="flex justify-between items-start mb-3">
                   <div>
                     <h3 className="text-xl font-bold group-hover:text-emerald-400 transition-colors">
-                      BearDelivery SaaS
+                      BearaDelivery SaaS
                     </h3>
                     <span className="text-xs text-(--text-muted)">
                       Lead Frontend Engineer • Multi-Restaurant Delivery Platform
