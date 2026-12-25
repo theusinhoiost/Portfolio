@@ -10,7 +10,7 @@ Personal portfolio showcasing my engineering work across **Java 25 (Spring Boot 
 ## 🚀 Featured Projects
 
 - **FoodRush Ecosystem** ([Live Product](https://foodrushbr.com.br) | [Instagram](https://instagram.com/foodrushbr)): Commercial event-driven food delivery platform powered by Java 25, Spring Boot 4.1, RabbitMQ (Topic Exchanges & DLQ), Redis 7, PostgreSQL 17, Flyway, Nginx Gateway, Mercado Pago Split Payments, Prometheus/Grafana, and an Angular 22 SSR frontend with a Kitchen Display System (KDS).
-- **BearDelivery SaaS** ([Live Demo](https://bearadelivery.com.br) | [Repository](https://github.com/Bear-System-Brasil/Bear-delivery-app-web)): Production multi-restaurant delivery SaaS built with Next.js 15, React 19, TanStack Query, Zustand, Socket.IO, Vitest (2,020+ unit tests), and Playwright E2E.
+- **BearDelivery SaaS** ([Live Demo](https://bearadelivery.com.br) | [Repository](https://github.com/Beara-Brasil/Beara-delivery-app-web)): Production multi-restaurant delivery SaaS built with Next.js 15, React 19, TanStack Query, Zustand, Socket.IO, Vitest (2,020+ unit tests), and Playwright E2E.
 
 ## 🛠️ Tech Stack
 
